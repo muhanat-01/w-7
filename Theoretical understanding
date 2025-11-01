@@ -1,0 +1,34 @@
+Q1: Define algorithmic bias and provide two examples
+
+Definition: Algorithmic bias occurs when an automated decision-making system produces systematically unfair outcomes for certain individuals or groups. Bias can originate from training data, model design, objective functions, or deployment context.
+
+Examples:
+
+Hiring systems: A recruiting model trained on historical hiring data that reflects past under‑hiring of women may learn to prefer male candidates, penalizing qualified women.
+
+Recidivism risk scores: A criminal-risk model trained on historical arrest and conviction records may produce higher risk scores for certain racial groups if policing or judicial practices were biased.
+
+Q2: Transparency vs Explainability
+
+Transparency: Openness about how a system is built, what data it uses, and what objectives it optimizes. Includes access to model specifications, features, training data provenance, and documentation.
+
+Explainability: The ability to provide understandable reasons for a particular model decision (local explanations) or for overall model behavior (global explanations).
+
+Why both matter: Transparency supports auditability, accountability, and reproducibility. Explainability helps users, stakeholders, and affected people understand and contest decisions—critical for trust and recourse.
+
+Q3: GDPR impact on AI development in the EU
+
+Requires lawful bases for processing personal data (consent, contract, legal obligation, legitimate interest, etc.).
+
+Data minimisation and purpose limitation — only collect what is necessary.
+
+Right to explanation / automated decision-making protections: individuals have rights to meaningful information about automated decisions, and under certain circumstances, to obtain human review.
+
+Requires Data Protection Impact Assessments (DPIAs) for high‑risk automated processing; affects dataset collection, storage, and model deployment.
+
+Ethical Principles Matching
+
+A) Justice — Fair distribution of AI benefits and risks.
+B) Non-maleficence — Ensuring AI does not harm individuals or society.
+C) Autonomy — Respecting users’ right to control their data and decisions.
+D) Sustainability — Designing AI to be environmentally friendly.

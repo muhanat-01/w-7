@@ -1,0 +1,49 @@
+Case 1: Biased Hiring Tool (Amazon example)
+
+Source(s) of bias:
+
+Training data bias: Historical resumes reflected male-dominated hires, so the model learned spurious correlations (e.g., favoring male-associated words, specific schools, or career gaps).
+
+Label bias: Using past hiring outcomes as labels encodes human biases.
+
+Feature engineering bias: Inclusion of proxies for gender (e.g., extracurricular keywords, graduation years) without neutralisation.
+
+Three fixes to make the tool fairer:
+
+Re-label and re-sample data: Use curated balanced datasets or synthetic augmentation to correct representation gaps. Remove explicitly sensitive attributes and known proxies where possible.
+
+Adopt fairness-aware learning: Incorporate constraints or regularizers that enforce parity criteria (e.g., demographic parity, equal opportunity) during training, or post-process scores to mitigate disparities.
+
+Human-in-the-loop & structured interviews: Use the model as a screening aid (not final decision). Combine algorithmic shortlist with anonymized review panels and structured rubrics.
+
+Metrics to evaluate fairness post-correction:
+
+Demographic parity / disparate impact ratio (selection rate group A / group B).
+
+Equal opportunity difference (true positive rate difference between groups).
+
+Calibration within groups (does predicted risk/score match observed selection outcomes across groups?).
+
+False negative / false positive rates by group if relevant.
+
+Case 2: Facial Recognition in Policing
+
+Ethical risks:
+
+Wrongful arrests & liberty harm: Misidentification can lead to arrest, detention, or legal consequences for innocent people, disproportionately affecting minorities.
+
+Privacy & surveillance creep: Ubiquitous use erodes anonymity in public spaces and chills lawful protest/assembly.
+
+Discrimination & trust loss: Higher error rates for certain groups amplify historic injustices and reduce public trust in law enforcement.
+
+Policy recommendations for responsible deployment:
+
+Moratorium / strict limits: Prohibit automated identification for high‑stakes actions (arrest, charging) unless evidence of reliability across demographics exists.
+
+Human oversight & corroboration: Require human verification and corroborating evidence before any enforcement action is taken based on a facial match.
+
+Transparency & audit logs: Publish system performance by demographic group, maintain auditable logs of model use, and conduct independent third‑party audits.
+
+Consent & deployment zones: Avoid use in sensitive contexts (protests, schools) and require clear signage where systems operate.
+
+Data governance: Strictly limit and delete images, forbid sharing with private entities without oversight, and use DPIAs
